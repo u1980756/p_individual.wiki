@@ -1,1 +1,1 @@
-[http://localhost/p_individual/pi_2/wiki.html#](http://localhost/p_individual/pi_2/wiki.html#)
+[https://u1980756.github.io/p_individual/pi_2/wiki.html#](https://u1980756.github.io/p_individual/pi_2/wiki.html#)
