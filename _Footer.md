@@ -2,7 +2,8 @@
 # Pràctica 3
 ## 6. Modificar el funcionament del memori situat a pi_3 perquè tingui en compte el número de cartes configurat a les opcions.
 En el "game_controller.js" he creat una variable que recupera el item config i si no el troba fa que per defecte el nombre de cartes sigui 2 i la dificultat 3.
-Desrpés transformem la cadena de caractes(json) a un objecte JavaScript.
+<br>
+Seguidament transformem la cadena de caractes(json) a un objecte JavaScript.
 Mitjançant l'objecte obtingut podem obtenir el nombre de cartes i la dificultat.
 ![image](https://user-images.githubusercontent.com/125288094/227797536-ab8d02f5-db4e-498f-9245-f7ba41eee53e.png)
 
